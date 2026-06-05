@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dokumentasi PulseCare BP Analyzer</title>
+  <link rel="stylesheet" href="docs.css" />
+</head>
+<body>
+  <header>
+    <a href="../index.html">← Kembali ke Dashboard</a>
+    <h1>Dokumentasi PulseCare BP Analyzer</h1>
+    <p>Simulasi Web Analisis Tekanan Darah Digital</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Deskripsi Project</h2>
+      <p>
+        PulseCare BP Analyzer adalah website simulasi yang digunakan untuk menampilkan proses
+        analisis tekanan darah digital. Project ini dibuat berbasis HTML, CSS, dan JavaScript,
+        dengan fokus pada logic code pembacaan data sensor, konversi ADC, pengolahan sinyal,
+        serta penentuan status tekanan darah.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tujuan</h2>
+      <ul>
+        <li>Membuat simulasi web monitoring tekanan darah digital.</li>
+        <li>Mengimplementasikan logic code dari konsep CuffnCode.</li>
+        <li>Menampilkan hasil pengukuran dalam bentuk dashboard dan grafik realtime.</li>
+        <li>Menyediakan dokumentasi project untuk GitHub Pages.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Alur Sistem</h2>
+      <ol>
+        <li>Sensor tekanan membaca tekanan udara dari manset.</li>
+        <li>Sinyal sensor diperkuat menggunakan rangkaian amplifier.</li>
+        <li>Sinyal dikonversi menjadi nilai ADC.</li>
+        <li>Program melakukan pemrosesan data tekanan.</li>
+        <li>Web menampilkan hasil sistolik, diastolik, MAP, pulse, dan status.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Logic Code</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fungsi</th>
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>adcToVoltage()</code></td>
+            <td>Mengubah nilai ADC menjadi tegangan.</td>
+          </tr>
+          <tr>
+            <td><code>voltageToPressure()</code></td>
+            <td>Mengubah tegangan menjadi estimasi tekanan dalam mmHg.</td>
+          </tr>
+          <tr>
+            <td><code>mapPressure()</code></td>
+            <td>Menghitung nilai Mean Arterial Pressure.</td>
+          </tr>
+          <tr>
+            <td><code>classify()</code></td>
+            <td>Menentukan status hasil tekanan darah.</td>
+          </tr>
+          <tr>
+            <td><code>sensorWave()</code></td>
+            <td>Membuat simulasi gelombang tekanan manset.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Cara Menjalankan</h2>
+      <ol>
+        <li>Ekstrak file zip project.</li>
+        <li>Buka file <code>index.html</code> menggunakan browser.</li>
+        <li>Pilih kondisi simulasi.</li>
+        <li>Klik tombol <b>Mulai</b>.</li>
+        <li>Lihat hasil pada dashboard.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Script Video Demo</h2>
+      <blockquote>
+        Halo, kami dari kelompok ... Pada mini project ini kami membuat PulseCare BP Analyzer,
+        yaitu simulasi web untuk analisis tekanan darah digital. Web ini menampilkan nilai
+        sistolik, diastolik, pulse, MAP, ADC, grafik tekanan, dan riwayat pembacaan. Project ini
+        dibuat dengan HTML, CSS, dan JavaScript sebagai implementasi logic code dari konsep CuffnCode.
+      </blockquote>
+    </section>
+  </main>
+
+  <footer>
+    <p>PulseCare BP Analyzer Documentation</p>
+  </footer>
+</body>
+</html>
