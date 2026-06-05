@@ -50,6 +50,3 @@ Logic code
 Dashboard web
 ```
 
-## Script Presentasi Singkat
-
-Pada project ini kami membuat PulseCare BP Analyzer, yaitu simulasi web analisis tekanan darah digital. Sistem ini menampilkan proses logic code dari pembacaan sensor, konversi ADC, pengolahan nilai tekanan, hingga menampilkan hasil sistolik, diastolik, pulse, MAP, grafik, dan status tekanan darah.
